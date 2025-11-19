@@ -1,0 +1,1 @@
+"Hello, I'm just testing how to publish a txt file into an s3 artificat"
