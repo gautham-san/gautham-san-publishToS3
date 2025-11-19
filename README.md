@@ -1,5 +1,9 @@
 # Publish Artifacts to Amazon S3 (Python + boto3)
 
+
+<img width="500" alt="Screenshot 2025-11-18 at 11 02 06 PM" src="https://github.com/user-attachments/assets/135b7530-429b-4aba-8309-9c22187787b7" />
+
+
 This project contains **two simple Python scripts**:
 
 1. A **demo uploader** that uploads a single `demo.txt` file to S3.  
